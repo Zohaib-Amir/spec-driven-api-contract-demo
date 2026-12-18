@@ -1,0 +1,23 @@
+{
+  "note": "Simulated sample data. Seeds the backend and is served by the frontend mock server.",
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Draft the data export checklist",
+      "status": "done",
+      "createdAt": "2026-01-05T09:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Review the nightly import script",
+      "status": "in_progress",
+      "createdAt": "2026-01-06T14:30:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Write setup notes for new contributors",
+      "status": "todo",
+      "createdAt": "2026-01-07T08:15:00Z"
+    }
+  ]
+}

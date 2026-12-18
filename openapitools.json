@@ -1,0 +1,26 @@
+{
+  "$schema": "./node_modules/@openapitools/openapi-generator-cli/config.schema.json",
+  "spaces": 2,
+  "generator-cli": {
+    "version": "7.28.0",
+    "generators": {
+      "backend": {
+        "generatorName": "python-fastapi",
+        "inputSpec": "#{cwd}/spec.yaml",
+        "output": "#{cwd}/backend/generated",
+        "packageName": "tasks_api",
+        "templateDir": "#{cwd}/templates/python-fastapi",
+        "openapiGeneratorIgnoreList": [
+          "tests/**", "README.md", "openapi.yaml", "requirements.txt", "pyproject.toml",
+          "setup.cfg", ".flake8", ".gitignore", "Dockerfile", "docker-compose.yaml"
+        ]
+      },
+      "frontend": {
+        "generatorName": "typescript-fetch",
+        "inputSpec": "#{cwd}/spec.yaml",
+        "output": "#{cwd}/frontend/src/generated",
+        "openapiGeneratorIgnoreList": ["docs/**"]
+      }
+    }
+  }
+}

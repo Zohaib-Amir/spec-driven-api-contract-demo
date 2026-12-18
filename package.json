@@ -1,0 +1,16 @@
+{
+  "name": "spec-driven-api-contract-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One OpenAPI spec, generated FastAPI stubs and TypeScript client, contract tests on both ends.",
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "clean": "node -e \"for (const d of ['backend/generated', 'frontend/src/generated']) require('fs').rmSync(d, { recursive: true, force: true })\"",
+    "generate": "npm run clean && openapi-generator-cli generate"
+  },
+  "devDependencies": {
+    "@openapitools/openapi-generator-cli": "2.44.1"
+  }
+}
